@@ -1,0 +1,1 @@
+Every building in EC take 1km of land.
