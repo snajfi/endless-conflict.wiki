@@ -11,8 +11,10 @@ Every building in EC take 1km of land.
 * Train cavalry every round
 ### TAVERN
 * Has impact on happiness
+* Percentage of taverns in land * tavern effect
 ### WATCHTOWER
 * Increase the strength of the army
+* Percentage of watchtowers in land * watchtower effect
 
 
 ***
